@@ -1,10 +1,10 @@
-# PersonalAgent
+# DUMBO
 
 **An AI agent with its own computer. It browses, fills in forms, researches, writes and handles email in a sandbox you can watch and take over.**
 
-[Live site](https://personalagent.onelifevibe.com) · Built and run by [Mark DeLeap King](https://markdeleapking.com)
+[Live site](https://dumbo.onelifevibe.com) · Built and run by [Mark DeLeap King](https://markdeleapking.com)
 
-![PersonalAgent home page](screenshots/desktop.png)
+![DUMBO home page](screenshots/desktop.png)
 
 ## The problem
 
@@ -52,7 +52,7 @@ Node.js · Postgres · Docker and Playwright for sandboxed browsers · DeepSeek 
 ## Screens
 
 <p>
-  <img src="screenshots/mobile.png" alt="PersonalAgent on a phone" width="300">
+  <img src="screenshots/mobile.png" alt="DUMBO on a phone" width="300">
 </p>
 
 ---
