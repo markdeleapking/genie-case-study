@@ -1,10 +1,10 @@
-# DUMBO
+# GENIE
 
-**An AI agent with its own computer. It browses, fills in forms, researches, writes and handles email in a sandbox you can watch and take over.**
+**An AI agent with her own computer. She browses, fills in forms, researches, writes and handles email in a sandbox you can watch and take over.**
 
-[Live site](https://dumbo.onelifevibe.com) · Built and run by [Mark DeLeap King](https://markdeleapking.com)
+[Live site](https://genie.onelifevibe.com) · Built and run by [Mark DeLeap King](https://markdeleapking.com)
 
-![DUMBO home page](screenshots/desktop.png)
+![GENIE home page](screenshots/desktop.png)
 
 ## The problem
 
@@ -13,11 +13,11 @@ Chat assistants can tell you how to do something, but they rarely do it. An agen
 ## What I built
 
 - **A fresh computer for every task.** Each browser task runs in its own short-lived container. Its network can reach the public internet but not the host, other containers or private address ranges.
-- **Live view and handover.** People watch the agent work step by step. When a site asks for a sign-in, a texted code, a password or a captcha, the agent stops and hands the screen to the person. If nobody takes over, it saves its place and parks the task.
-- **Runs on its own clock.** Scheduled tasks in the person's local time, email-triggered tasks, page watches, reminders and a morning brief.
+- **Live view and handover.** People watch the agent work step by step. When a site asks for a sign-in, a texted code, a password or a captcha, the agent stops and hands the screen to the person. If nobody takes over, she saves her place and parks the task.
+- **Runs on her own clock.** Scheduled tasks in the person's local time, email-triggered tasks, page watches, reminders and a morning brief.
 - **Works where people already are.** Web app, installable PWA, Telegram with action buttons, web push and voice in and out.
 - **Connectors.** MCP connectors (Streamable HTTP) plus one-click access to every OneLifeVibe site through [OneLifeVibe Connect](https://github.com/markdeleapking/onelifevibe-platform).
-- **Memory and documents.** Nightly memory of people and preferences, long conversation compaction, and a library of documents that print to PDF. Reads PDFs, Word files and spreadsheets.
+- **Memory and documents.** Nightly memory of people and preferences, long conversation compaction, and a library of documents that print to PDF. She reads PDFs, Word files and spreadsheets.
 
 ## Architecture
 
@@ -52,7 +52,7 @@ Node.js · Postgres · Docker and Playwright for sandboxed browsers · DeepSeek 
 ## Screens
 
 <p>
-  <img src="screenshots/mobile.png" alt="DUMBO on a phone" width="300">
+  <img src="screenshots/mobile.png" alt="GENIE on a phone" width="300">
 </p>
 
 ---
